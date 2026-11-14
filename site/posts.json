@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "strawberry-browser-a-quick-read-before-you-start-using-it",
+      "title": "Strawberry Browser | A quick read before you start using it | comparison",
+      "excerpt": "I’m sharing a short breakdown of my individual experience with Strawberry Browser.",
+      "category": "AI",
+      "date": "2026-11-14",
+      "readingTime": "4 min read",
+      "featured": true,
+      "research": false,
+      "artLabel": "PLATFORM",
+      "artBackground": "#e8e2ff",
+      "artInk": "#43318f",
+      "tags": [
+        "strawberry-browser",
+        "ai",
+        "bot",
+        "grok",
+        "software-engineering"
+      ]
+    },
+    {
       "slug": "grok-bot-marketplace-are-you-guys-on-there-yet",
       "title": "Grok Bot Marketplace—are you guys on there yet?",
       "excerpt": "A quick heads-up on what exactly this Grok Marketplace does",
