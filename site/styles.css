@@ -803,3 +803,20 @@ h1 span {
 }
 
 pre{overflow: auto;}
+
+
+.article-content pre {
+  background: #0B1220;
+  color: #E2E8F0;
+  padding: 22px;
+  border: 1px solid #1E293B;
+  border-radius: 12px;
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.article-content pre code {
+  font-size: 14px;
+  line-height: 1.8;
+  font-family: "Fira Code", monospace;
+}

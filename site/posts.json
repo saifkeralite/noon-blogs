@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "python-playwrite-automation-script-for-price-tracking",
+      "title": "Stop Paying for Deal Alerts: Build a Local Store Stock and Price Tracker in 10 Minutes with Python",
+      "excerpt": "Skip $20/mo deal-alert apps. Build your own with Python and Playwright, and get Discord alerts when items hit stock or go on sale.",
+      "category": "Offers",
+      "date": "2026-12-02",
+      "readingTime": "10 min read",
+      "featured": true,
+      "research": false,
+      "artLabel": "PLATFORM",
+      "artBackground": "#e8e2ff",
+      "artInk": "#43318f",
+      "tags": [
+        "python",
+        "playwright",
+        "automation",
+        "price-tracking",
+        "dev-tools",
+        "software-engineering"
+      ]
+    },
+    {
       "slug": "strawberry-browser-a-quick-read-before-you-start-using-it",
       "title": "Strawberry Browser | A quick read before you start using it | comparison",
       "excerpt": "I’m sharing a short breakdown of my individual experience with Strawberry Browser.",
